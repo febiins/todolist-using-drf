@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+venv/
+env/
+
+# Django specific files
+*.log
+*.pot
+*.mo
+db.sqlite3
+media/
+static_collected/ # Or whatever your COLLECTSTATIC_DIRS is set to
+local_settings.py # Or any file containing sensitive local configurations
+
+# IDE and Editor specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# OS generated files
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# Others
+.env
